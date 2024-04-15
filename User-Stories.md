@@ -10,7 +10,7 @@ User Story Sentence: As a traveler in a foreign country, I want to easily transl
 ### Acceptance Tests:
 * Ensure the app translates text and speech accurately in multiple languages.
 * Verify that the user interface is intuitive and accessible within two clicks from the home screen.
-* Test the response time for translations does not exceed 3 seconds.
+* Test the response time for translations does not exceed 3-5 seconds.
 
 ## User Story 2: Weather Forecast
 ### Title: Travel Weather Guide
