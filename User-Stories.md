@@ -59,3 +59,27 @@ User Story Sentence: As an adventurous traveler, I want the app to prompt me to 
 * Test the randomness and frequency of the photo upload prompts.
 * Ensure that photos and notes can be easily added and edited.
 * Confirm that the travel journal is exportable in at least two formats (e.g., PDF, HTML).
+
+## User Story 6: Local Transportation Schedules
+### Title: On-the-Go Transit Planner
+User Story Sentence: As a traveler relying on public transport, I want to access bus and train schedules in real-time for any given city, so that I can plan my travel routes efficiently and avoid delays.
+### Feature Tasks:
+1. Integrate APIs from local transportation services to provide real-time schedules and updates.
+1. Allow users to search for transportation options by entering their current location and destination.
+1. Display route options with estimated travel times and costs.
+### Acceptance Tests:
+* Confirm that transportation schedules reflect real-time information and are accurate.
+* Test the search functionality to ensure it returns logical and efficient route options.
+* Ensure the interface provides clear, step-by-step navigation guidance.
+
+## User Story 7: Currency Exchange Information
+### Title: Travel Money Exchange Assistant
+User Story Sentence: As a traveler managing a budget, I want to view current exchange rates and find nearby currency exchange businesses, so that I can get the best rates and convert my money conveniently.
+### Feature Tasks:
+1. Implement a feature to display current currency exchange rates based on user's location or selected currency.
+1. Provide a map or list of nearby currency exchange locations with rates and operating hours.
+1. Include an option for users to set alerts for favorable exchange rates.
+### Acceptance Tests:
+* Ensure the currency exchange rates are updated at least once every hour.
+* Verify the accuracy of information about currency exchange locations and their rates.
+* Test the alerts feature to confirm that it notifies users promptly when selected rates are available.
