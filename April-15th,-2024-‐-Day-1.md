@@ -16,4 +16,7 @@ Tasks:
 > 1st Auth0 app for locals (dev)
 
 
+# Afternoon/Evning
 
+* Add API urls and keys to env file
+* Start building out the server side code
