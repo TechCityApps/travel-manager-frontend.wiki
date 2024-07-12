@@ -19,4 +19,4 @@ Responsive Mobile App that provides multiple features to improve a user’s expe
 * Time prompt for photo upload. At random times. Final result is an exported capsule. 
 
 # Scalability:
-Social media platform for trip overview capsules for other travelers to experience your metrics?
+Social media platform for trip overview capsules for other travelers to experience your metrics.
